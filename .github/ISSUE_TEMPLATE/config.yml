@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 René Koch
+# SPDX-License-Identifier: MIT
+---
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/glodrik-forge/glodrik/security/policy
+    about: Follow the private reporting instructions for vulnerabilities.
+  - name: Glodrik application issues
+    url: https://github.com/glodrik-forge/glodrik/issues/new/choose
+    about: Report application bugs and installation problems unrelated to the demo.
+...
