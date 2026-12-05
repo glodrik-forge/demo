@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 René Koch
+# SPDX-License-Identifier: MIT
+---
+# Runs on Ansible's implicit localhost, inside the execution environment: no server needed.
+- name: Hello from Glodrik
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Say hello
+      ansible.builtin.debug:
+        msg: "Hello, {{ greeting_name | default('World') }}!"
+...

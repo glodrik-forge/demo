@@ -1,0 +1,36 @@
+# SPDX-FileCopyrightText: 2026 René Koch
+# SPDX-License-Identifier: MIT
+---
+# A pretend deployment for the demo template's survey: it only reports what it would do. Runs on Ansible's
+# implicit localhost, inside the execution environment. The survey's answers are extra variables and win
+# over the defaults below; questions it didn't show set nothing.
+- name: Deploy the demo application
+  hosts: localhost
+  gather_facts: false
+  vars:
+    app_version: 1.0.0
+    target_env: staging
+    rollout: rolling
+    maintenance_window: now
+    batch_size: 2
+    smoke_tests: true
+  tasks:
+    - name: Check the change ticket
+      ansible.builtin.assert:
+        that: change_ticket is defined
+        fail_msg: A deployment to production needs a change ticket.
+      when: target_env == "production"
+
+    - name: Deploy
+      ansible.builtin.debug:
+        msg: >-
+          Version {{ app_version }} goes to {{ target_env }}{{ production }},
+          {{ 'in batches of ' ~ batch_size if rollout == 'rolling' else 'all at once' }}.
+      vars:
+        production: "{{ ' with ' ~ change_ticket ~ ', ' ~ maintenance_window if target_env == 'production' else '' }}"
+
+    - name: Run the smoke tests
+      ansible.builtin.debug:
+        msg: The smoke tests passed.
+      when: smoke_tests | bool
+...
