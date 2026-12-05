@@ -19,6 +19,12 @@ to add the demo project, inventory, and templates to your Glodrik installation. 
 Use the [demo issue chooser](https://github.com/glodrik-forge/demo/issues/new/choose) for questions or bugs about
 these examples.
 
+## :robot: AI attribution
+
+[AIA Primarily AI, New content, Human-initiated, Reviewed, Claude Opus 5.5, GPT-6.2 Sol v1.0](https://aiattribution.github.io/)
+
+This demo is written with AI. Human authors decide what is built, and review and approve every change.
+
 ## :page_facing_up: License
 
 The playbooks are under the [MIT License](LICENSES/MIT.txt).
