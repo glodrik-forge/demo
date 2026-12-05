@@ -1,16 +1,24 @@
-# Glodrik demo
+# :test_tube: Glodrik demo
 
-The playbook behind Glodrik's demo data: a project, an inventory, a credential and a template that runs it.
+Two example playbooks for trying [Glodrik](https://github.com/glodrik-forge/glodrik). Both run on `localhost`
+inside the execution environment, so you can try them without a separate managed host.
 
-Both playbooks run on Ansible's implicit `localhost`, inside the execution environment, so they need no server.
+## :rocket: Try the demo
 
-- `hello.yml` says hello. Set `greeting_name` as an extra variable to change who it greets.
-- `deploy.yml` pretends to deploy an application and reports what it would do. The demo template's survey asks for
-  its variables, with a page and choices that show only for production.
+Follow the [first-job setup guide](https://github.com/glodrik-forge/glodrik/blob/main/install/podman/README.md#the-first-job)
+to add the demo project, inventory, and templates to your Glodrik installation. Then open **Templates** and try
+**Demo Template** or **Demo Deployment**.
 
-Load the demo data into Glodrik, or remove it again, as described in Glodrik's
-[installation guide](https://github.com/glodrik-forge/glodrik/blob/main/install/podman/README.md).
+| Playbook | What it shows |
+| --- | --- |
+| [`hello.yml`](hello.yml) | Prints a greeting. Set `greeting_name` in the extra variables to change who it greets. |
+| [`deploy.yml`](deploy.yml) | Prints the deployment choices from the survey. Choosing production reveals extra questions. |
 
-## License
+## :speech_balloon: Get help
 
-[MIT](LICENSES/MIT.txt). Copy the playbook into your own projects as you like.
+Use the [demo issue chooser](https://github.com/glodrik-forge/demo/issues/new/choose) for questions or bugs about
+these examples.
+
+## :page_facing_up: License
+
+The playbooks are under the [MIT License](LICENSES/MIT.txt).
