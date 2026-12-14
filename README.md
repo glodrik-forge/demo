@@ -5,7 +5,7 @@ inside the execution environment, so you can try them without a separate managed
 
 ## :rocket: Try the demo
 
-Follow the [first-job setup guide](https://github.com/glodrik-forge/glodrik/blob/main/install/podman/README.md#the-first-job)
+Follow the [first-job setup guide](https://github.com/glodrik-forge/glodrik/blob/main/install/ansible/README.md#the-first-job)
 to add the demo project, inventory, and templates to your Glodrik installation. Then open **Templates** and try
 **Demo Template** or **Demo Deployment**.
 
